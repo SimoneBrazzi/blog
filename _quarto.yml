@@ -19,8 +19,8 @@ website:
     left:
       - text: Home
         href: index.qmd
-      - text: Projects
-        href: projects.qmd
+      - text: Posts
+        href: posts.qmd
       - text: Resume
         href: resume.qmd
     right:
@@ -32,13 +32,14 @@ website:
 format:
   html:
     theme:
-      dark: [darkly, theme_dark_custom.scss]
-      light: [flatly, theme_light_custom.scss] 
-    code-link: TRUE
+      dark: [darkly, themes/theme_dark_custom.scss]
+      light: [flatly, themes/theme_light_custom.scss]
+    code-link: true
     code-fold: show
-    code-line-numbers: TRUE
-    code-copy: TRUE
-    highlight-style: monokai
+    code-line-numbers: true
+    code-copy: true
+    syntax-highlighting:
+      light: themes/tokyonight-light.theme
+      dark: themes/tokyonight-dark.theme
 
 editor: visual
-

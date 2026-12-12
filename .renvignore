@@ -1,0 +1,4 @@
+# redundant when renv::snapshot.type("explicit")
+# still useful to leave it here so that if the snapshot type gets switched to implicit, this ensure the main R env will not read inside posts/
+# the switch can happen with a simple renv::init()
+posts/

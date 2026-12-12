@@ -1,3 +1,2 @@
 Type: project
-
 Improts: knitr, rmarkdown, downlit, xml2

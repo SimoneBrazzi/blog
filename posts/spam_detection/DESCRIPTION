@@ -1,0 +1,11 @@
+Type: project
+Imports:
+    tidyverse,
+    gt,
+    reticulate,
+    plotly,
+    RColorBrewer,
+    wordcloud,
+    downlit,
+    xml2,
+    reticulate

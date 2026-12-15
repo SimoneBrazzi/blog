@@ -1,5 +1,12 @@
 project:
   type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+    - posts.qmd
+    - posts/spam_detection/index.qmd
+    - resume.qmd
 
 execute:
   freeze: true
@@ -33,6 +40,8 @@ website:
         href: https://www.linkedin.com/in/simone-brazzi-289028160/
 format:
   html:
+    toc: true
+    number-sections: true
     theme:
       dark: [darkly, themes/theme_dark_custom.scss]
       light: [flatly, themes/theme_light_custom.scss]

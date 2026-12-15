@@ -1,2 +1,2 @@
 Type: project
-Improts: knitr, rmarkdown, downlit, xml2
+Imports: knitr, rmarkdown, downlit, xml2

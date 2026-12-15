@@ -9,3 +9,5 @@ Imports:
     downlit,
     xml2,
     reticulate
+    knitr,
+    rmarkdown
